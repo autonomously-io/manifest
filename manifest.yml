@@ -1,0 +1,7 @@
+repos:
+  - dest: charts
+    url: git@github.com:autonomously-io/charts.git
+  - dest: site
+    url: git@github.com:autonomously-io/autonomously-io.github.io.git
+  - dest: manifest
+    url: git@github.com:autonomously-io/manifest.git
