@@ -1,9 +1,13 @@
 repos:
   - dest: charts
     url: git@github.com:autonomously-io/charts.git
+    branch: main
   - dest: site
     url: git@github.com:autonomously-io/autonomously-io.github.io.git
+    branch: main
   - dest: awesome-autonomous-operation
     url: git@github.com:autonomously-io/awesome-autonomous-operation.git
+    branch: main
   - dest: manifest
     url: git@github.com:autonomously-io/manifest.git
+    branch: main
